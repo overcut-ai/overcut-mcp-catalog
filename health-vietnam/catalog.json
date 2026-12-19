@@ -1,0 +1,37 @@
+{
+  "name": "Health Vietnam",
+  "description": "Read-only clinical reference, 13 WHO Asia-Pacific medical/nutrition calculators, and healthcare directory MCP server with zero authentication required (informational only; avoid sending identifiable PHI).",
+  "category": "data",
+  "tags": [
+    "healthcare",
+    "medicine",
+    "nutrition",
+    "clinical-calculators",
+    "vietnam",
+    "read-only"
+  ],
+  "websiteUrl": "https://github.com/healthvietnam/healthvietnam.com",
+  "serverConfig": {
+    "url": "https://healthvietnam.com/mcp"
+  },
+  "recommendedTools": [
+    "search_medical_guides",
+    "calculate_health_metric",
+    "get_clinical_methodology",
+    "search_medical_directory"
+  ],
+  "allTools": [
+    "search_medical_guides",
+    "get_medical_knowledge_graph",
+    "search_medical_hubs",
+    "list_health_topics",
+    "recommend_clinical_tools",
+    "calculate_health_metric",
+    "get_clinical_methodology",
+    "get_health_quiz_methodology",
+    "calculate_vn_salary_benefits",
+    "search_medical_directory",
+    "search_healthcare_jobs",
+    "get_career_knowledge_graph"
+  ]
+}
